@@ -1,0 +1,13 @@
+*
+!src/
+!src/**
+!public/
+!public/**
+!tools/
+!tools/check-release.mjs
+!index.html
+!package.json
+!package-lock.json
+!tsconfig.json
+!vercel.json
+!vite.config.ts

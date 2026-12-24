@@ -1,0 +1,802 @@
+{
+  "date": "2026-12-24",
+  "node": "v24.13.0",
+  "platform": "win32",
+  "arch": "x64",
+  "rawBytes": 1398612,
+  "allJsGzip": 116183,
+  "matchesCleanBuild": true,
+  "files": [
+    {
+      "path": "assets/Pages-DucvJ4Jl.js",
+      "bytes": 13435,
+      "gzipBytes": 5440,
+      "sha256": "7248a624828f2fceb6d294a5451c2495fec9ec32c8fbd6a29f99e86e10de990a"
+    },
+    {
+      "path": "assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+      "bytes": 36932,
+      "gzipBytes": 36852,
+      "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543"
+    },
+    {
+      "path": "assets/index-BFAd_aFd.css",
+      "bytes": 19777,
+      "gzipBytes": 5891,
+      "sha256": "ae46be83d2a80f4ef23a15ab98816c4c5786324e60c5037b511bdcccf1ffea9d"
+    },
+    {
+      "path": "assets/index-BMjfxpym.js",
+      "bytes": 328738,
+      "gzipBytes": 107836,
+      "sha256": "32d95fcf737f7b622882790d710ecf8ae3e3329c8473e45ea6ae0af726655143"
+    },
+    {
+      "path": "assets/provider.worker-BF4hkKWj.js",
+      "bytes": 5535,
+      "gzipBytes": 2907,
+      "sha256": "686a43ff668fdb7bc2f49f666c2c0fde2ebcd9091d7343fc5e6dce8147c43139"
+    },
+    {
+      "path": "assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+      "bytes": 50936,
+      "gzipBytes": 50974,
+      "sha256": "382475f38242c52d42a3e5ff8dc69b5d73f10d0d21e4550b5fe232984688779a"
+    },
+    {
+      "path": "dusk.webp",
+      "bytes": 248196,
+      "gzipBytes": 247575,
+      "sha256": "b49030076c5f3f1229e51f4f16513024ec3066293a9e5b007878323b20b31cb8"
+    },
+    {
+      "path": "index.html",
+      "bytes": 746,
+      "gzipBytes": 423,
+      "sha256": "f43abaff48249e2870fdb7f3fe0f391dad905cff7a2bba0615c44f6c8f5503f3"
+    },
+    {
+      "path": "inference.json",
+      "bytes": 145975,
+      "gzipBytes": 42450,
+      "sha256": "50365778abc9475232a42732474db21b0cc9811cd0700cb155fd25d39fa9f792"
+    },
+    {
+      "path": "mark.svg",
+      "bytes": 308,
+      "gzipBytes": 224,
+      "sha256": "008b9b4b4c1567056256ae72af4125563c6b187ac346907e0dbbd676cdef2906"
+    },
+    {
+      "path": "masthead.webp",
+      "bytes": 242054,
+      "gzipBytes": 242147,
+      "sha256": "d7689f4056865a5ea563a8ada2490485131adc011b058bdcd8a3ee5453d72ff6"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 30854,
+      "gzipBytes": 5642,
+      "sha256": "141cb7918cda368a6824fefe23f1e176c315fa80a23589bbcebe31ede35b557d"
+    },
+    {
+      "path": "relief.webp",
+      "bytes": 275126,
+      "gzipBytes": 275229,
+      "sha256": "5af7e1eb3be328abe2b2944ca91e1daec5ac1a67dd55c1132d20b07f4322112d"
+    }
+  ],
+  "localReview": {
+    "report": [
+      {
+        "engine": "chromium",
+        "version": "159.0.8154.113",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ],
+          [
+            "quadrat layer",
+            0
+          ],
+          [
+            "winter dark",
+            0
+          ],
+          [
+            "table",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": true,
+        "initial": {
+          "resources": [
+            "/masthead.webp",
+            "/assets/index-BMjfxpym.js",
+            "/assets/index-BFAd_aFd.css",
+            "/relief.webp",
+            "/mark.svg",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+            "/mark.svg"
+          ],
+          "domContentLoadedMs": 261
+        },
+        "polygonProbes": 256,
+        "rendered": true,
+        "touch": true
+      },
+      {
+        "engine": "firefox",
+        "version": "162.0.1",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ],
+          [
+            "quadrat layer",
+            0
+          ],
+          [
+            "winter dark",
+            0
+          ],
+          [
+            "table",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": true,
+        "initial": {
+          "resources": [
+            "/assets/index-BMjfxpym.js",
+            "/masthead.webp",
+            "/assets/index-BFAd_aFd.css",
+            "/mark.svg",
+            "/relief.webp",
+            "/mark.svg",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2"
+          ],
+          "domContentLoadedMs": 306
+        },
+        "polygonProbes": 256,
+        "rendered": true
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ],
+          [
+            "quadrat layer",
+            0
+          ],
+          [
+            "winter dark",
+            0
+          ],
+          [
+            "table",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": true,
+        "initial": {
+          "resources": [
+            "/masthead.webp",
+            "/assets/index-BMjfxpym.js",
+            "/assets/index-BFAd_aFd.css",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+            "/mark.svg",
+            "/relief.webp",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2"
+          ],
+          "domContentLoadedMs": 123
+        },
+        "polygonProbes": 256,
+        "rendered": true,
+        "touch": true
+      }
+    ],
+    "errors": []
+  },
+  "cleanStatic": {
+    "report": [
+      {
+        "engine": "chromium",
+        "version": "159.0.8154.113",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": false,
+        "initial": {
+          "resources": [
+            "/masthead.webp",
+            "/assets/index-BMjfxpym.js",
+            "/assets/index-BFAd_aFd.css",
+            "/relief.webp",
+            "/mark.svg",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+            "/mark.svg"
+          ],
+          "domContentLoadedMs": 320
+        },
+        "rendered": true,
+        "touch": true
+      },
+      {
+        "engine": "firefox",
+        "version": "162.0.1",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": false,
+        "initial": {
+          "resources": [
+            "/assets/index-BMjfxpym.js",
+            "/assets/index-BFAd_aFd.css",
+            "/masthead.webp",
+            "/mark.svg",
+            "/relief.webp",
+            "/mark.svg",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2"
+          ],
+          "domContentLoadedMs": 417
+        },
+        "rendered": true
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": false,
+        "initial": {
+          "resources": [
+            "/masthead.webp",
+            "/assets/index-BMjfxpym.js",
+            "/assets/index-BFAd_aFd.css",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+            "/mark.svg",
+            "/relief.webp",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2"
+          ],
+          "domContentLoadedMs": 117
+        },
+        "rendered": true,
+        "touch": true
+      }
+    ],
+    "errors": []
+  },
+  "liveProvider": {
+    "report": [
+      {
+        "name": "chromium",
+        "version": "159.0.8154.113",
+        "axe": [
+          [
+            "provider",
+            0
+          ],
+          [
+            "winter dark",
+            0
+          ],
+          [
+            "table",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ],
+          [
+            "mobile 320",
+            0
+          ]
+        ],
+        "widths": [
+          1440,
+          1024,
+          960,
+          768,
+          570,
+          390,
+          360,
+          320
+        ],
+        "live": true,
+        "stageMs": {
+          "loading": 256,
+          "checking": 1243,
+          "drawing": 1300
+        },
+        "readyMs": 1452,
+        "probes": 1610,
+        "missed": 0,
+        "requests": 1
+      },
+      {
+        "name": "firefox",
+        "version": "162.0.1",
+        "axe": [
+          [
+            "provider",
+            0
+          ],
+          [
+            "winter dark",
+            0
+          ],
+          [
+            "table",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ],
+          [
+            "mobile 320",
+            0
+          ]
+        ],
+        "widths": [
+          1440,
+          1024,
+          960,
+          768,
+          570,
+          390,
+          360,
+          320
+        ],
+        "live": true,
+        "stageMs": {
+          "loading": 414,
+          "checking": 1159,
+          "drawing": 1319
+        },
+        "readyMs": 1602,
+        "probes": 1610,
+        "missed": 0,
+        "requests": 1
+      },
+      {
+        "name": "webkit",
+        "version": "27.2",
+        "axe": [
+          [
+            "provider",
+            0
+          ],
+          [
+            "winter dark",
+            0
+          ],
+          [
+            "table",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ],
+          [
+            "mobile 320",
+            0
+          ]
+        ],
+        "widths": [
+          1440,
+          1024,
+          960,
+          768,
+          570,
+          390,
+          360,
+          320
+        ],
+        "live": true,
+        "stageMs": {
+          "loading": 134,
+          "checking": 1016,
+          "drawing": 1062
+        },
+        "readyMs": 1209,
+        "probes": 1610,
+        "missed": 0,
+        "requests": 1
+      }
+    ],
+    "errors": []
+  },
+  "faults": {
+    "report": [
+      {
+        "name": "chromium",
+        "version": "159.0.8154.113",
+        "axe": [
+          [
+            "throttled",
+            0
+          ],
+          [
+            "changed",
+            0
+          ],
+          [
+            "failed mobile",
+            0
+          ]
+        ],
+        "widths": [
+          320
+        ],
+        "live": false,
+        "requests": 3
+      },
+      {
+        "name": "firefox",
+        "version": "162.0.1",
+        "axe": [
+          [
+            "throttled",
+            0
+          ],
+          [
+            "changed",
+            0
+          ],
+          [
+            "failed mobile",
+            0
+          ]
+        ],
+        "widths": [
+          320
+        ],
+        "live": false,
+        "requests": 3
+      },
+      {
+        "name": "webkit",
+        "version": "27.2",
+        "axe": [
+          [
+            "throttled",
+            0
+          ],
+          [
+            "changed",
+            0
+          ],
+          [
+            "failed mobile",
+            0
+          ]
+        ],
+        "widths": [
+          320
+        ],
+        "live": false,
+        "requests": 3
+      }
+    ],
+    "errors": []
+  },
+  "cleanFaults": {
+    "report": [
+      {
+        "name": "chromium",
+        "version": "159.0.8154.113",
+        "axe": [
+          [
+            "throttled",
+            0
+          ],
+          [
+            "changed",
+            0
+          ],
+          [
+            "failed mobile",
+            0
+          ]
+        ],
+        "widths": [
+          320
+        ],
+        "live": false,
+        "requests": 3
+      },
+      {
+        "name": "firefox",
+        "version": "162.0.1",
+        "axe": [
+          [
+            "throttled",
+            0
+          ],
+          [
+            "changed",
+            0
+          ],
+          [
+            "failed mobile",
+            0
+          ]
+        ],
+        "widths": [
+          320
+        ],
+        "live": false,
+        "requests": 3
+      },
+      {
+        "name": "webkit",
+        "version": "27.2",
+        "axe": [
+          [
+            "throttled",
+            0
+          ],
+          [
+            "changed",
+            0
+          ],
+          [
+            "failed mobile",
+            0
+          ]
+        ],
+        "widths": [
+          320
+        ],
+        "live": false,
+        "requests": 3
+      }
+    ],
+    "errors": []
+  },
+  "touchRecovery": {
+    "browser": "159.0.8154.113",
+    "width": 390,
+    "touch": true,
+    "offlineRequests": 0,
+    "stalledRequests": 1,
+    "timeoutMs": 45127,
+    "manualRetryRequests": 1,
+    "recoveredQuadrats": 445,
+    "winterQueenExact": 8
+  }
+}

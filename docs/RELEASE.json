@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-24",
+  "node": "v24.13.0",
+  "platform": "win32",
+  "arch": "x64",
+  "rawBytes": 1240028,
+  "allJsGzip": 110853,
+  "matchesCleanBuild": true,
+  "files": [
+    {
+      "path": "assets/Pages-BaOFYOox.js",
+      "bytes": 12610,
+      "gzipBytes": 5145,
+      "sha256": "af0150cc40583be80cc723bafafad8f2f4246a12d0075c75452a92d394889ffc"
+    },
+    {
+      "path": "assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+      "bytes": 36932,
+      "gzipBytes": 36852,
+      "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543"
+    },
+    {
+      "path": "assets/index-CDrQt7Co.js",
+      "bytes": 324317,
+      "gzipBytes": 105708,
+      "sha256": "ee32267d005f8e9f47a7945840e3bba851c50c6a857c807fea908a7565ae8236"
+    },
+    {
+      "path": "assets/index-D4fNAawS.css",
+      "bytes": 18103,
+      "gzipBytes": 5508,
+      "sha256": "f5f878eb0b4ee84120e15d8cefdd24eb24093a1a26c6547a3b3acb5fa8333f9a"
+    },
+    {
+      "path": "assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+      "bytes": 50936,
+      "gzipBytes": 50974,
+      "sha256": "382475f38242c52d42a3e5ff8dc69b5d73f10d0d21e4550b5fe232984688779a"
+    },
+    {
+      "path": "dusk.webp",
+      "bytes": 248196,
+      "gzipBytes": 247575,
+      "sha256": "b49030076c5f3f1229e51f4f16513024ec3066293a9e5b007878323b20b31cb8"
+    },
+    {
+      "path": "index.html",
+      "bytes": 686,
+      "gzipBytes": 405,
+      "sha256": "39a507eb70a4ba276030c927903e493db48e3ee7c6bfa8dafedd5130cc6249f0"
+    },
+    {
+      "path": "mark.svg",
+      "bytes": 308,
+      "gzipBytes": 224,
+      "sha256": "008b9b4b4c1567056256ae72af4125563c6b187ac346907e0dbbd676cdef2906"
+    },
+    {
+      "path": "masthead.webp",
+      "bytes": 242054,
+      "gzipBytes": 242147,
+      "sha256": "d7689f4056865a5ea563a8ada2490485131adc011b058bdcd8a3ee5453d72ff6"
+    },
+    {
+      "path": "notices.txt",
+      "bytes": 30760,
+      "gzipBytes": 5593,
+      "sha256": "08735d4015a01e3b31a5ff94c1174cb7583ec7582d12d9bafd1723b32c48a5e4"
+    },
+    {
+      "path": "relief.webp",
+      "bytes": 275126,
+      "gzipBytes": 275229,
+      "sha256": "5af7e1eb3be328abe2b2944ca91e1daec5ac1a67dd55c1132d20b07f4322112d"
+    }
+  ],
+  "localReview": {
+    "report": [
+      {
+        "engine": "chromium",
+        "version": "159.0.8154.113",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ],
+          [
+            "quadrat layer",
+            0
+          ],
+          [
+            "winter dark",
+            0
+          ],
+          [
+            "table",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": true,
+        "initial": {
+          "resources": [
+            "/assets/index-CDrQt7Co.js",
+            "/assets/index-D4fNAawS.css",
+            "/relief.webp",
+            "/mark.svg",
+            "/masthead.webp",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+            "/mark.svg"
+          ],
+          "domContentLoadedMs": 369
+        },
+        "polygonProbes": 256,
+        "rendered": true,
+        "touch": true
+      },
+      {
+        "engine": "firefox",
+        "version": "162.0.1",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ],
+          [
+            "quadrat layer",
+            0
+          ],
+          [
+            "winter dark",
+            0
+          ],
+          [
+            "table",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": true,
+        "initial": {
+          "resources": [
+            "/assets/index-CDrQt7Co.js",
+            "/assets/index-D4fNAawS.css",
+            "/mark.svg",
+            "/relief.webp",
+            "/mark.svg",
+            "/masthead.webp",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2"
+          ],
+          "domContentLoadedMs": 321
+        },
+        "polygonProbes": 256,
+        "rendered": true
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ],
+          [
+            "quadrat layer",
+            0
+          ],
+          [
+            "winter dark",
+            0
+          ],
+          [
+            "table",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": true,
+        "initial": {
+          "resources": [
+            "/assets/index-CDrQt7Co.js",
+            "/assets/index-D4fNAawS.css",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+            "/mark.svg",
+            "/relief.webp",
+            "/masthead.webp",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2"
+          ],
+          "domContentLoadedMs": 97
+        },
+        "polygonProbes": 256,
+        "rendered": true,
+        "touch": true
+      }
+    ],
+    "errors": []
+  },
+  "cleanStatic": {
+    "report": [
+      {
+        "engine": "chromium",
+        "version": "159.0.8154.113",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": false,
+        "initial": {
+          "resources": [
+            "/assets/index-CDrQt7Co.js",
+            "/assets/index-D4fNAawS.css",
+            "/relief.webp",
+            "/mark.svg",
+            "/masthead.webp",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+            "/mark.svg"
+          ],
+          "domContentLoadedMs": 278
+        },
+        "rendered": true,
+        "touch": true
+      },
+      {
+        "engine": "firefox",
+        "version": "162.0.1",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": false,
+        "initial": {
+          "resources": [
+            "/assets/index-CDrQt7Co.js",
+            "/assets/index-D4fNAawS.css",
+            "/mark.svg",
+            "/relief.webp",
+            "/mark.svg",
+            "/masthead.webp",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2"
+          ],
+          "domContentLoadedMs": 418
+        },
+        "rendered": true
+      },
+      {
+        "engine": "webkit",
+        "version": "27.2",
+        "axe": [
+          [
+            "explorer",
+            0
+          ],
+          [
+            "sensitivity dark",
+            0
+          ],
+          [
+            "Methods",
+            0
+          ],
+          [
+            "Benchmarks",
+            0
+          ],
+          [
+            "Research",
+            0
+          ],
+          [
+            "mobile",
+            0
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1024,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390,
+          1440,
+          390
+        ],
+        "private": false,
+        "initial": {
+          "resources": [
+            "/assets/index-CDrQt7Co.js",
+            "/assets/index-D4fNAawS.css",
+            "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2",
+            "/mark.svg",
+            "/relief.webp",
+            "/masthead.webp",
+            "/assets/source-serif-4-latin-wght-normal-DMe4EKeb.woff2"
+          ],
+          "domContentLoadedMs": 90
+        },
+        "rendered": true,
+        "touch": true
+      }
+    ],
+    "errors": []
+  }
+}
