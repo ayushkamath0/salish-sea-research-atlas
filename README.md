@@ -26,7 +26,7 @@ npm run build
 npm run candidate
 ```
 
-Open [the candidate on localhost](http://127.0.0.1:4176). The Explorer requests about 4.4 MB directly from NOAA via Esri on the first visit to the map. Select **Load map** on data-saving or very slow connections. No API key, hosted database, map tile service or paid subscription is required.
+After starting the local server, open `http://127.0.0.1:4176`. The Explorer requests about 4.4 MB directly from NOAA via Esri on the first visit to the map. Select **Load map** on data-saving or very slow connections. No API key, hosted database, map tile service or paid subscription is required.
 
 1. Select **Compare rankings** from the opening view to see the winter shift. Compare the top 45, 89 and 112. See how many cells the lists share and how tied values affect the boundary.
 2. Choose **Winter**, **Hotspots**, **Queen** and **0.05**. Switch among Normal, Permutation and Exact. Then compare Rook and Include overlaps. An unavailable simulation is explicitly disabled.
